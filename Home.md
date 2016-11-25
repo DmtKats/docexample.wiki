@@ -5,7 +5,7 @@ Welcome to the docexample wiki!
 * [Introduction](Page-1)
 * [Release Notes](https://github.com/DmtKats/docexample/blob/master/RELEASE.md)
 * [Examples](https://github.com/DmtKats/docexample/tree/master/examples)
-* [Tutorials](https://github.com/DmtKats/docexample/wiki/Tutorials)
+* [Tutorials](Tutorials)
 
 here is a nice image:
 
