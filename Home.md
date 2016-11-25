@@ -2,7 +2,7 @@ Welcome to the docexample wiki!
 
 ## Table of contents
 
-* [Introduction](https://github.com/DmtKats/docexample/wiki/Page-1)
+* [Introduction](Page-1)
 * [Release Notes](https://github.com/DmtKats/docexample/blob/master/RELEASE.md)
 * [Examples](https://github.com/DmtKats/docexample/tree/master/examples)
 * [Tutorials](https://github.com/DmtKats/docexample/wiki/Tutorials)
