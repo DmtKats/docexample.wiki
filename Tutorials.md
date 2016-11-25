@@ -1,3 +1,3 @@
 ## Contents
 
-* [Tutorial 1 - Hello universe!]
+* [Tutorial 1 - Hello world] (https://en.wikipedia.org/wiki/World)
